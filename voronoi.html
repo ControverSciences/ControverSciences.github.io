@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ControverSciences.org</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ControverSciences est un portail collaboratif et indépendant qui rassemble les publications scientifiques autour de questions controversées, en les rendant accessible à tous.">
+  <meta name="author" content="Thibault Latrille">
+  <meta name="Keywords" content="controverse scientifique débat discussion interpretation polémique">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/ControverSciences-1a5c1e6943f129e238e4753a6eb02b26b0d417437b7d1b9da526269af5e4e521.png">
+  
+  <link rel="icon"
+        type="image/png"
+        href="/assets/favicon-59715d6b9c0070414066df33b1a36bd59f9593b515f72fc69d0bc71d0daeffe4.png">
+  <link rel="stylesheet" media="all" href="/assets/application.debug-182a2b0bbecb736a25716e39dde8ff89d45a422f2cee8e073c0ef772f962b28a.css" />
+
+      <script src="/assets/not_logged.debug-15b62e7d035ecd38c6734c10b03587eff8ae265e2f20b8ff3c02cd9d3e3919a9.js"></script>
+
+    
+      <!--[if lt IE 9]>
+      <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/r29/html5.min.js">
+      </script>
+    <![endif]-->
+
+</head>
+<body>
+<header id="top" class="navbar navbar-fixed-top bs-docs-nav" role="banner">
+  <div class="container">
+    <div class="navbar-header">
+      <button class="navbar-toggle collapsed" data-target=".bs-navbar-collapse"
+              data-toggle="collapse" type="button">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <ul class="nav navbar-nav">
+        <li><a id="logo-header" href="/"><span class="icon icon-frog"></span></a></li>
+      </ul>
+    </div>
+    <nav class="navbar-collapse bs-navbar-collapse collapse" role="navigation" style="height: 1px;">
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Les controverses</strong> <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/"><b><span class="icon-search bigger"></span> &nbsp Voir les controverses</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/discover.html"><b><span class="icon-hatch bigger" ></span> &nbsp Comment naissent-elles ?</b></a> </li>
+            <li><a href="/timelines_graph.html"><b><span class="icon-network bigger" ></span> &nbsp Sont-elles liées ?</b></a> </li>
+            <li><a href="/tag-pairs-graph.html"><b><span class="icon-circo bigger" ></span> &nbsp Sont-elles inter-disciplinaires ?</b></a> </li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Controver</strong>Sciences <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/home.html"><b><span class="icon-rocket bigger" ></span> &nbsp Visite guidée du site</b></a> </li>
+            <li><a href="/about.html"><b><span class="icon icon-frog bigger" ></span> &nbsp Qui sommes-nous ?</b></a></li>
+            <li class="divider"></li>
+            <li><a href="/users.html"><b><span class="icon-users bigger" ></span> &nbsp Qui sont les contributeurs ?</b></a> </li>
+            <li><a href="/comics.html"><b><span class="icon-superman bigger" ></span> &nbsp Quel contributeur êtes-vous ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/contributions.html"><b><span class="icon-graph-int bigger" ></span> &nbsp Le site évolue-t-il ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/magna-charta.html"><b><span class="glyphicon glyphicon-book font12" ></span> &nbsp La charte du site</b></a></li>
+            <li><a href="/faq.html"><b><span class="glyphicon glyphicon-question-sign font12" ></span> &nbsp FAQ</b></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="notifications">
+</div>
+<div id="error-container" class="container-fluid">
+</div>
+  <div class="row">
+    <div class="col-xs-12 col-md-offset-2 col-md-8 center">
+      <span id="static" class="alert alert-warning alert-dismissible show" role="alert"  style="margin-bottom: 10px; margin-top: 10px;">
+        <strong>Controver</strong>Sciences est archivé. Il reste consultable mais il n'est plus possible de contribuer. <br>
+        Le code source pour faire tourner le serveur reste disponible sur <a href="https://github.com/ThibaultLatrille/ControverSciences" target="_blank">GitHub</a>.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </span>
+    </div>
+  </div>
+
+<script src="/assets/voronoi.debug-982f071d3d50a35dd68fa458044e7fd0cabdaea0ac737b932c6c3ad7b86a14dc.js"></script>
+
+<script type="text/javascript">
+
+</script>
+
+<script id="script" type="text/javascript">
+
+    var palettess = [
+        ["#F9ED69", "#F08A5D", "#B83B5E", "#6A2C70"],
+        ["#2B2E4A", "#E84545", "#903749", "#53354A"],
+        ["#48466D", "#3D84A8", "#46CDCF", "#ABEDD8"],
+        ["#2D4059", "#EA5455", "#F07B3F", "#FFD460"],
+        ["#EB586F", "#D8E9F0", "#4AA0D5", "#454553"],
+        ["#FF5335", "#DFE0D4", "#3E92A3", "#353940"],
+        ["#0C2233", "#065471", "#f5c767", "#ffa056"],
+        ["#EEFCA9", "#B7E576", "#83CC61", "#5A9E7C"],
+        ["#384137", "#406661", "#3BB873", "#94ED88"],
+        ["#081F37", "#5FC9F3", "#2E79BA", "#1E549F"],
+        ["#FF6464", "#FFBD67", "#F8FE85", "#5BE7A9"],
+        ["#EB2A5D", "#FF6F41", "#FFB44B", "#FFEB7D"],
+        ["#F35F5F", "#CC435F", "#F1EA65", "#36A3EB"],
+        ["#FF9234", "#FFCD3C", "#FAFCB4", "#B0DB72"],
+        ["#2C5460", "#BBDC2F", "#61B136", "#CBE0E0"],
+        ["#1B4B4D", "#F3F66F", "#F1D15F", "#E8984A"],
+        ["#422B72", "#266D98", "#3CB29A", "#C4F080"],
+        ["#FFE0A3", "#E18237", "#943939", "#6A2634"],
+        ["#D93153", "#EB5033", "#FF9D00", "#FFD82C"],
+        ["#FBE0D8", "#4D727E", "#283644", "#7A6552"],
+        ["#FEED30", "#FF6868", "#924992", "#504077"],
+        ["#5D697A", "#383838", "#F66B34", "#F2D639"],
+        ["#217756", "#63B75D", "#B0D553", "#FCED25"],
+        ["#FADB3F", "#ECF7C5", "#EA5656", "#27332D"]
+    ];
+
+    var images = [];
+
+    images.push("/assets/clipping/path1-7c7985f2ce40682bba2b771776a5f598804548bbbcd459c419f035dad61958c5.png");
+    images.push("/assets/clipping/path2-3365d80555919920228b5a721d2c1932203891f3556f853518b6b4ddb058742c.png");
+    images.push("/assets/clipping/path3-8e4991894b0059bbb237bb063a92142a043e7af02c16fbf7a2fe37029006f642.png");
+    images.push("/assets/clipping/path4-72e699530f0da462019c60108a909ab28a0e5066951494bf9079c4a2cb562867.png");
+    images.push("/assets/clipping/path5-8f77e3737afa8f457cfc1576f0aeb56d1565c5c54eaeb29fbcbcd1856fca734a.png");
+    images.push("/assets/clipping/path6-d9c2569b6170463e1e3df6ac868d8f61292a93cdc17bf999aba196dff8e1bddd.png");
+    images.push("/assets/clipping/path7-76af37b7cace187ef566ce4c12973b4a3800019e3695424294eddc7057bf6dd2.png");
+    images.push("/assets/clipping/path8-bd24909c24dfa5356e81997662a97c58468b8a6692b54d0c21eb85246e85ab21.png");
+    images.push("/assets/clipping/path9-451fd97eee0e942bca58dfa8db33d684100c4a0d6920185bf0b89efa0b807189.png");
+    images.push("/assets/clipping/path10-839b7f0821b3e5d65d66628df56be7c83417bf79eb3a23bde90a857d835e70c6.png");
+    images.push("/assets/clipping/path11-6d6aecd795d4708933200357e15549f9f80bd756926aa493c0976800739e72fd.png");
+    images.push("/assets/clipping/path12-39c77ba559c047480583956ab8b426950cea692b0388671db8d4d7a824082ed3.png");
+    images.push("/assets/clipping/path13-4533969242bc6de35c7a6af9bd5e3c436cea43344db900fdb6505d8e01370a4f.png");
+    images.push("/assets/clipping/path14-caadab7ff874a3577c62a082e8c44b53cacb6a6250ecd72a65ad9217dc2fc60b.png");
+    images.push("/assets/clipping/path15-456aa717268b8140cb473e79406008c94fee3ea9c3ea894be9eabfb4bb6920c4.png");
+    images.push("/assets/clipping/path16-1a6dc0e1e5239cda35edf07cbbcedbb1e1450ead2274e787530375e2329f3cae.png");
+    images.push("/assets/clipping/path17-a5e6a679f4f2e05a5179bc2db79e254b0cbe1d7f3855a915d8328e21efcf875f.png");
+    images.push("/assets/clipping/path18-5c6f0202f90f740696254a6108a31623037f65fabe31d53d6da26f244497e06d.png");
+    images.push("/assets/clipping/path19-785dda70592ea44de414b89261436bb6bb33bd5fc4516c43330ede115203d41c.png");
+    images.push("/assets/clipping/path20-3843120a95247c356279b30c98d37c98380664ae3c19a2df7aafddcbdd9c8421.png");
+    images.push("/assets/clipping/path21-952ae9dd441e7fe66aaa26897af7b8ecf478973160fe32aeaf637e0f1590b3c9.png");
+    images.push("/assets/clipping/path22-26b4ad6a33c5c9e4e5155f6e5f75e48997f8606aa5670d3c47ca671c958bfcce.png");
+    images.push("/assets/clipping/path23-bcb93bb2f27bba5005ff391df4841d887bdcd1ee2a7439dd3a131469a1fc30bf.png");
+    images.push("/assets/clipping/path24-ab8ecef6973bb29c8339cf09caf80cf95aa4567ec906ecf7288865450acc7365.png");
+    images.push("/assets/clipping/path25-ef6a42f6a24ee8f9f7168abbd08431480790126aac6fb13f118a5b874ccb220f.png");
+    images.push("/assets/clipping/path26-4e2104fcc8cb7b144f40b44f525fb31f7991452b3fb4680b50440f11a967cb18.png");
+    images.push("/assets/clipping/path27-354c37403d3c94e16b7bc56a6e9b19e615e904c76bb75abe50b0014fd48ee6a1.png");
+    images.push("/assets/clipping/path28-cbbf4f0c379757a7764dd77d072f39fb06b456ca9ef9279758f6cd1d50802f8d.png");
+    images.push("/assets/clipping/path29-d52f6be77f2f966934dbe669b06b2e4416123810bd0599804b8dafde073e7f26.png");
+    images.push("/assets/clipping/path30-eb4086a19427d1e7746a982d01f1952edbaa1296bfd8893d5360a4098b332395.png");
+    images.push("/assets/clipping/path31-c5ff122369f25fa6fb3810d7a67090b2e4ee7676cd42a54c0380dc680507f304.png");
+    images.push("/assets/clipping/path32-dc375ce9ba9bf574333818655bf97e0c44f564420a59a7cde09289b93963994e.png");
+    images.push("/assets/clipping/path33-c8b8567cc6d4f3a2f5234ae97aa533c5237951a846d870285537579e3fd9ab63.png");
+    images.push("/assets/clipping/path34-15e681c828782a69f78ce2b6d8663e728427999fca7a42af0f8e9ff28d8bd8fd.png");
+    images.push("/assets/clipping/path35-1083f1781f8e00d5dba5b17ece854f0f8161bb5c3ad75c4c217a8bf4e82b4c9c.png");
+    images.push("/assets/clipping/path36-94b5879af363a81b7a36be9f3768905a5d7542acadabebd2c6ac45006e1f2d97.png");
+    images.push("/assets/clipping/path37-039c8dccb1a141793fe2844fb86c042366e4c7339b337e01d47fe8aead1b703a.png");
+    images.push("/assets/clipping/path38-5de80be3fc79074011e9dc1bca3d55b4fab9c27da1938c0667cb20c4357d1e63.png");
+    images.push("/assets/clipping/path39-028ca696f908d272b6d4b098e669cb68f2d14fbca951fb9a821eaac009726e17.png");
+    images.push("/assets/clipping/path40-fabb3f9878f4151b28063e10d51265dce8e9e0affbf7442b81e2a354dd8fcbc9.png");
+    images.push("/assets/clipping/path41-dab58e461b13f4e4639daa754d0667869ac06cc46c556322c3d68f29bf1fddce.png");
+    images.push("/assets/clipping/path42-0896f633c0a486b8bf3569edac5c6c204679928136465e4887d3b9df5d591f60.png");
+    images.push("/assets/clipping/path43-95e3d63ff8f0e35c43b262491bd8f00dfdf597750f4b4ba249e97defbf6c892d.png");
+    images.push("/assets/clipping/path44-406aab01130ecf315b9d90c0cc215e5168cb6a22974ab85f2839b111265e5faf.png");
+    images.push("/assets/clipping/path45-87da6b53e6737a14d5ef6ac0fec83a085659a077686ba8f90259024634062914.png");
+    images.push("/assets/clipping/path46-d9c3bf7c0601dce8bc54c55b5f1c3d41a797a1334fdef60ec52ef7eaec6b406f.png");
+    images.push("/assets/clipping/path47-dc67a42b26eb85ae877e3697685dc62ddd9a65960e98362c6218e3f7c6d04bc2.png");
+    images.push("/assets/clipping/path48-30c62fb6abb8ca38017993419e571496eaef624e0cc19161061cad525bc82d41.png");
+    images.push("/assets/clipping/path49-bc72deb47e1ea5846589e92ef454acfdac738ad79a85d8f2d247fd30474d51e0.png");
+    images.push("/assets/clipping/path50-53f9537f4eedac321672ffd97155e1435ec960609873b5912a2bee064044bca6.png");
+    images.push("/assets/clipping/path51-fbae57560de8e49fb8b9e6ead8794d07008713d26e312fe3ce76adba800655c2.png");
+    images.push("/assets/clipping/path52-c5d7c4449f3eb206ac57dc61e0bcb0cef9c987521b45f52d1057ea352c2b79d3.png");
+    images.push("/assets/clipping/path53-8bd78e9a919d058cc9a33f78471fee8c24083eade9fb5d822b1958bc51515ce4.png");
+    images.push("/assets/clipping/path54-b9c6df95845dc260a1c292edb9765db54ce3410710ea6da6191996ff9cf6b9a3.png");
+    images.push("/assets/clipping/path55-291fd17848da4b5f06f842356d52861a76b626e066d23f805ec3bf7d39f3464c.png");
+
+    var VoronoiDemo = {
+        voronoi: new Voronoi(),
+        sites: [],
+        diagram: null,
+        margin: 100,
+        canvas: null,
+        bbox: {xl: 0, xr: 800, yt: 0, yb: 800},
+
+        init: function () {
+            var me = this;
+            this.canvas = document.getElementById('voronoiCanvas');
+            this.randomSites();
+            this.render();
+            $('#upload-btn').show(300);
+        },
+
+        randomSites: function () {
+            this.sites = [];
+            this.diagram = this.voronoi.compute(this.sites, this.bbox);
+
+            var x0 = 0, y0 = 0, r = 0, teta = 0, data = [], a = Math.random() * 30 + 1, b = Math.random() * 2.6 + 1.5, c = Math.floor((Math.random() * 2)) * 2 - 1;
+            for (i = 0; i < Math.floor((Math.random() * 50) + 25); i++) {
+                r = r + a;
+                teta = teta + b * c;
+                x = r * Math.cos(teta) + x0;
+                y = r * Math.sin(teta) + y0;
+                data.push([x, y])
+            }
+            var xo = this.margin;
+            var dx = this.canvas.width - this.margin * 2;
+            var yo = this.margin;
+            var dy = this.canvas.height - this.margin * 2;
+            var palette = palettess[Math.floor((Math.random() * palettess.length))];
+            for (var i = 0; i < data.length; i++) {
+                this.addSite(self.Math.round(xo + (data[i][0] + r) / (2 * r) * dx),
+                        self.Math.round(yo + (data[i][1] + r) / (2 * r) * dy), palette);
+            }
+        },
+
+        addSite: function (x, y, palette) {
+            var sites = this.sites.slice(0);
+            sites.push({x: x, y: y});
+            var diagram = this.voronoi.compute(sites, this.bbox);
+            var site = sites[sites.length - 1];
+            var neighbors = diagram.cells[site.voronoiId].getNeighborIds();
+            if (neighbors.length < 4) {
+                var excludePalette = palette.slice(0), nNeighbors = neighbors.length;
+                while (nNeighbors--) {
+                    var cell = diagram.cells[neighbors[nNeighbors]];
+                    if (cell) {
+                        excludePalette = $(excludePalette).filter(function (idx) {
+                            return excludePalette[idx] != cell.site.color;
+                        });
+                    }
+                }
+                var color = excludePalette[Math.floor((Math.random() * excludePalette.length))];
+                this.sites.push({x: x, y: y, color: color});
+            }
+            this.diagram = this.voronoi.compute(this.sites, this.bbox);
+        },
+
+        render: function () {
+            var ctx = this.canvas.getContext('2d');
+            var mask = new Image();
+            var self = this;
+            mask.crossOrigin = "";
+            mask.src = images[Math.floor((Math.random() * images.length))];
+            function loaded() {
+                ctx.globalCompositeOperation = 'source-over';
+                ctx.clearRect(0, 0, self.canvas.width, self.canvas.height);
+                ctx.drawImage(mask, 0, 0, 800, 800);
+
+                ctx.globalCompositeOperation = 'source-atop';
+                // background
+                ctx.globalAlpha = 1;
+                ctx.beginPath();
+                ctx.rect(0, 0, self.canvas.width, self.canvas.height);
+                ctx.fillStyle = '#fff';
+                ctx.fill();
+                ctx.strokeStyle = '#000';
+                ctx.stroke();
+                // voronoi
+                if (!self.diagram) {
+                    return;
+                }
+                ctx.strokeStyle = '#000';
+                // edges
+                var edges = self.diagram.edges,
+                        nEdges = edges.length,
+                        v;
+                if (nEdges) {
+                    var edge;
+                    ctx.beginPath();
+                    while (nEdges--) {
+                        edge = edges[nEdges];
+                        v = edge.va;
+                        ctx.moveTo(v.x, v.y);
+                        v = edge.vb;
+                        ctx.lineTo(v.x, v.y);
+                    }
+                    ctx.stroke();
+                }
+                // highlight cell under mouse
+                var sites = self.sites, cell,
+                        nSites = sites.length;
+                if (!nSites) {
+                    return;
+                }
+                while (nSites--) {
+                    site = sites[nSites];
+                    cell = self.diagram.cells[site.voronoiId];
+                    if (cell) {
+                        var halfedges = cell.halfedges,
+                                nHalfedges = halfedges.length;
+                        if (nHalfedges > 0) {
+                            v = halfedges[0].getStartpoint();
+                            ctx.beginPath();
+                            ctx.moveTo(v.x, v.y);
+                            for (var iHalfedge = 0; iHalfedge < nHalfedges; iHalfedge++) {
+                                v = halfedges[iHalfedge].getEndpoint();
+                                ctx.lineTo(v.x, v.y);
+                            }
+                            ctx.fillStyle = site.color;
+                            ctx.fill();
+                        }
+                    }
+                }
+                ctx.fill();
+            }
+
+            if (mask.complete) {
+                loaded()
+            } else {
+                mask.addEventListener('load', loaded);
+                mask.addEventListener('error', function () {
+                    alert('error')
+                })
+            }
+        }
+    };
+    $(document).ready(function () {
+        VoronoiDemo.init();
+    });
+</script>
+
+<div id="my-container" class="container-fluid">
+  <div class="col-xs-12 col-lg-8 col-lg-offset-2">
+    <div class="panel panel-default">
+      <div class="row">
+        <div class="col-xs-12 col-sm-8 col-sm-offset-2 col-md-6 col-md-offset-3">
+          <br>
+          <br>
+
+          <div class="panel panel-default">
+            <div class="clearfix">
+              <div style="margin-top: 5px">
+                <button type="button" class="btn btn-primary" onclick="VoronoiDemo.init();" style="margin-left: 5px">
+                  <span class="glyphicon glyphicon-refresh"></span> Relancer le générateur
+                </button>
+              </div>
+            </div>
+            <div id="canvasParent" class="center clearfix">
+              <noscript>You need to enable Javascript in your browser for this page to display properly.</noscript>
+              <div style="margin: 5px">
+                <canvas id="voronoiCanvas" class="img-responsive" width="800" height="800"></canvas>
+              </div>
+              <a id="download" type="button" class="btn btn-success pull-right" style="margin-right: 5px; margin-bottom: 5px">
+                <span class="glyphicon glyphicon-save"></span> Télécharger cet identicon
+              </a>
+            </div>
+          </div>
+          <br>
+          <br>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script type="text/javascript">
+
+    function downloadCanvas(link, canvasId, filename) {
+        link.href = document.getElementById(canvasId).toDataURL();
+        link.download = filename;
+    }
+
+    document.getElementById('download').addEventListener('click', function () {
+        downloadCanvas(this, 'voronoiCanvas', 'Identicon.png');
+    }, false);
+
+    function UploadPic(isAdmin) {
+
+        // Generate the image data
+        var canvas = document.getElementById('voronoiCanvas');
+
+        if (canvas.toBlob) {
+            canvas.toBlob(
+                    function (blob) {
+                        // Do something with the blob object,
+                        // e.g. creating a multipart form for file uploads:
+                        var formData = new FormData();
+                        formData.append('file', blob, "Identicon.png");
+
+                        if (isAdmin) {
+                            formData.append("admin", "true");
+                        }
+
+                        $('#upload-btn').hide();
+                        $('#progress').show();
+
+                        var request = new XMLHttpRequest();
+                        request.open("POST", "javascript:void(0)");
+                        request.onreadystatechange = function () {
+                            if (request.readyState == 4 && request.status == 200) {
+                                $('#progress').hide(300);
+                                $('#original img').attr("src", jQuery.parseJSON(request.response).picture.url);
+                            }
+                        };
+                        var metaTags = document.getElementsByTagName('meta');
+                        for (var i = 0; i < metaTags.length; i++) {
+                            if (metaTags[i].name === 'csrf-token') {
+                                request.setRequestHeader('X-CSRF-Token', metaTags[i].content);
+                            }
+                        }
+                        request.send(formData);
+                    },
+
+                    'image/png'
+            );
+        }
+
+    }
+</script>
+</body>
+<footer class="clearfix">
+  <div id="about-link" class="white-href">
+    
+    <a href="/about.html"><span class="icon-frog normal"></span> A propos</a>
+  </div>
+</footer>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.fancybox').fancybox({
+            openEffect: 'elastic',
+            closeEffect: 'elastic'
+        });
+        autosize($('textarea'));
+    });
+    $('#newissue').on('shown.bs.modal', function () {
+        $('.my-btn', this).responsiveEqualHeightGrid();
+    });
+</script>
+
+
+</html>

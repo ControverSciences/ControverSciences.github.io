@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ControverSciences.org</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ControverSciences est un portail collaboratif et indépendant qui rassemble les publications scientifiques autour de questions controversées, en les rendant accessible à tous.">
+  <meta name="author" content="Thibault Latrille">
+  <meta name="Keywords" content="controverse scientifique débat discussion interpretation polémique">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/ControverSciences-1a5c1e6943f129e238e4753a6eb02b26b0d417437b7d1b9da526269af5e4e521.png">
+  
+  <link rel="icon"
+        type="image/png"
+        href="/assets/favicon-59715d6b9c0070414066df33b1a36bd59f9593b515f72fc69d0bc71d0daeffe4.png">
+  <link rel="stylesheet" media="all" href="/assets/application.debug-182a2b0bbecb736a25716e39dde8ff89d45a422f2cee8e073c0ef772f962b28a.css" />
+
+      <script src="/assets/not_logged.debug-15b62e7d035ecd38c6734c10b03587eff8ae265e2f20b8ff3c02cd9d3e3919a9.js"></script>
+
+    
+      <!--[if lt IE 9]>
+      <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/r29/html5.min.js">
+      </script>
+    <![endif]-->
+
+</head>
+<body>
+<header id="top" class="navbar navbar-fixed-top bs-docs-nav" role="banner">
+  <div class="container">
+    <div class="navbar-header">
+      <button class="navbar-toggle collapsed" data-target=".bs-navbar-collapse"
+              data-toggle="collapse" type="button">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <ul class="nav navbar-nav">
+        <li><a id="logo-header" href="/"><span class="icon icon-frog"></span></a></li>
+      </ul>
+    </div>
+    <nav class="navbar-collapse bs-navbar-collapse collapse" role="navigation" style="height: 1px;">
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Les controverses</strong> <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/"><b><span class="icon-search bigger"></span> &nbsp Voir les controverses</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/discover.html"><b><span class="icon-hatch bigger" ></span> &nbsp Comment naissent-elles ?</b></a> </li>
+            <li><a href="/timelines_graph.html"><b><span class="icon-network bigger" ></span> &nbsp Sont-elles liées ?</b></a> </li>
+            <li><a href="/tag-pairs-graph.html"><b><span class="icon-circo bigger" ></span> &nbsp Sont-elles inter-disciplinaires ?</b></a> </li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Controver</strong>Sciences <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/home.html"><b><span class="icon-rocket bigger" ></span> &nbsp Visite guidée du site</b></a> </li>
+            <li><a href="/about.html"><b><span class="icon icon-frog bigger" ></span> &nbsp Qui sommes-nous ?</b></a></li>
+            <li class="divider"></li>
+            <li><a href="/users.html"><b><span class="icon-users bigger" ></span> &nbsp Qui sont les contributeurs ?</b></a> </li>
+            <li><a href="/comics.html"><b><span class="icon-superman bigger" ></span> &nbsp Quel contributeur êtes-vous ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/contributions.html"><b><span class="icon-graph-int bigger" ></span> &nbsp Le site évolue-t-il ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/magna-charta.html"><b><span class="glyphicon glyphicon-book font12" ></span> &nbsp La charte du site</b></a></li>
+            <li><a href="/faq.html"><b><span class="glyphicon glyphicon-question-sign font12" ></span> &nbsp FAQ</b></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="notifications">
+</div>
+<div id="error-container" class="container-fluid">
+</div>
+  <div class="row">
+    <div class="col-xs-12 col-md-offset-2 col-md-8 center">
+      <span id="static" class="alert alert-warning alert-dismissible show" role="alert"  style="margin-bottom: 10px; margin-top: 10px;">
+        <strong>Controver</strong>Sciences est archivé. Il reste consultable mais il n'est plus possible de contribuer. <br>
+        Le code source pour faire tourner le serveur reste disponible sur <a href="https://github.com/ThibaultLatrille/ControverSciences" target="_blank">GitHub</a>.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </span>
+    </div>
+  </div>
+<div id="my-container" class="container-fluid">
+  <div class="col-xs-12 col-lg-8 col-lg-offset-2">
+    <div class="panel panel-default">
+      <div class="row">
+        <div class="col-xs-12 col-md-10 col-lg-offset-1">
+          <div id="magna-charta" class="panel-body">
+            <div id="not-timeline">
+              <h2>AREN – Corpus de textes </h2>
+              <h4 style="font-size: 2em">Textes sélectionnés et présentés par Controversciences</h4>
+
+              Pour chacun des thèmes suivants, les corpus comprennent :
+              <ul>
+                <li>des textes qui se prêtent au débat sur la plateforme numérique AREN</li>
+                <li>des textes qui peuvent être étudiés en classe, en amont du débat, pour préparer les élèves au niveau
+                  des contenus (définitions, notions, données empiriques, faits, points de vue, acteurs…)
+                </li>
+              </ul>
+
+              <b>Liste des thèmes :</b> <br>
+              <i>
+                À titre indicatif figure entre parenthèses la discipline dans laquelle les textes ont déjà été utilisés
+                en classe au lycée (en seconde, première ou terminale)
+              </i>
+
+              <ul>
+                <li>Arctique : ses enjeux géostratégiques (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_arctique.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_arctique.docx">docx</a></li>
+                <li>Biodiversité (SVT) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_biodiversite.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_biodiversite.docx">docx</a></li>
+                <li>Dessein intelligent (EMC, philosophie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_dessein_intelligent.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_dessein_intelligent.docx">docx</a></li>
+                <li>Mars : sa conquête (physique-chimie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_mars.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_mars.docx">docx</a></li>
+                <li>Ethique animale (EMC, philosophie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_ethique_animale.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_ethique_animale.docx">docx</a></li>
+                <li>Eugénisme (EMC, philosophie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_eugenisme.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_eugenisme.docx">docx</a></li>
+                <li>Hydrocarbures : extraction en eaux profondes (SVT) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_S1_hydrocarbures.pdf">pdf</a></li>
+                <li>Gaz de schiste (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_gaz_de_schiste.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_gaz_de_schiste.docx">docx</a></li>
+                <li>Glyphosate (SVT) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_S2_glyphosate.pdf">pdf</a></li>
+                <li>Mondialisation (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_Mondialisation.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_Mondialisation.docx">docx</a></li>
+                <li>Moteurs diesel et à essence (physique-chimie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_Diesel_Essence.pdf">pdf</a></li>
+                <li>Nourrir les humains (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_nourrir_les_humains.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_nourrir_les_humains.docx">docx</a></li>
+                <li>OGM : dans les cultures et dans l’alimentation (physique-chimie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_S1_OGM.pdf">pdf</a></li>
+                <li>Opérations militaires extérieures de la France (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2019_OPEX.pdf">pdf</a></li>
+                <li>Santé, corps et sport (géographie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_sante_corps_sport.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_sante_corps_sport.docx">docx</a></li>
+                <li>Energie : sources d’énergie fossiles et renouvelables (SVT) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2018_S1_energies_fossiles.pdf">pdf</a></li>
+                <li>Textiles innovants (physique-chimie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_textiles_innovants.pdf">pdf</a>, <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S2_textiles_innovants.docx">docx</a></li>
+                <li>Voiture électrique (physique-chimie) :  <a href="https://github.com/ThibaultLatrille/AREN-corpus/raw/master/2017_S1_Voiture_electrique.pdf">pdf</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+<footer class="clearfix">
+  <div id="about-link" class="white-href">
+    
+    <a href="/about.html"><span class="icon-frog normal"></span> A propos</a>
+  </div>
+</footer>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.fancybox').fancybox({
+            openEffect: 'elastic',
+            closeEffect: 'elastic'
+        });
+        autosize($('textarea'));
+    });
+    $('#newissue').on('shown.bs.modal', function () {
+        $('.my-btn', this).responsiveEqualHeightGrid();
+    });
+</script>
+
+
+</html>

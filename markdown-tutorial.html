@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ControverSciences.org</title>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ControverSciences est un portail collaboratif et indépendant qui rassemble les publications scientifiques autour de questions controversées, en les rendant accessible à tous.">
+  <meta name="author" content="Thibault Latrille">
+  <meta name="Keywords" content="controverse scientifique débat discussion interpretation polémique">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/ControverSciences-1a5c1e6943f129e238e4753a6eb02b26b0d417437b7d1b9da526269af5e4e521.png">
+  
+  <link rel="icon"
+        type="image/png"
+        href="/assets/favicon-59715d6b9c0070414066df33b1a36bd59f9593b515f72fc69d0bc71d0daeffe4.png">
+  <link rel="stylesheet" media="all" href="/assets/application.debug-182a2b0bbecb736a25716e39dde8ff89d45a422f2cee8e073c0ef772f962b28a.css" />
+
+      <script src="/assets/not_logged.debug-15b62e7d035ecd38c6734c10b03587eff8ae265e2f20b8ff3c02cd9d3e3919a9.js"></script>
+
+    
+      <!--[if lt IE 9]>
+      <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/r29/html5.min.js">
+      </script>
+    <![endif]-->
+
+</head>
+<body>
+<header id="top" class="navbar navbar-fixed-top bs-docs-nav" role="banner">
+  <div class="container">
+    <div class="navbar-header">
+      <button class="navbar-toggle collapsed" data-target=".bs-navbar-collapse"
+              data-toggle="collapse" type="button">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <ul class="nav navbar-nav">
+        <li><a id="logo-header" href="/"><span class="icon icon-frog"></span></a></li>
+      </ul>
+    </div>
+    <nav class="navbar-collapse bs-navbar-collapse collapse" role="navigation" style="height: 1px;">
+      <ul class="nav navbar-nav navbar-right">
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Les controverses</strong> <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/"><b><span class="icon-search bigger"></span> &nbsp Voir les controverses</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/discover.html"><b><span class="icon-hatch bigger" ></span> &nbsp Comment naissent-elles ?</b></a> </li>
+            <li><a href="/timelines_graph.html"><b><span class="icon-network bigger" ></span> &nbsp Sont-elles liées ?</b></a> </li>
+            <li><a href="/tag-pairs-graph.html"><b><span class="icon-circo bigger" ></span> &nbsp Sont-elles inter-disciplinaires ?</b></a> </li>
+          </ul>
+        </li>
+        <li class="dropdown">
+          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button">
+            <strong>Controver</strong>Sciences <span class="caret"></span>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="/home.html"><b><span class="icon-rocket bigger" ></span> &nbsp Visite guidée du site</b></a> </li>
+            <li><a href="/about.html"><b><span class="icon icon-frog bigger" ></span> &nbsp Qui sommes-nous ?</b></a></li>
+            <li class="divider"></li>
+            <li><a href="/users.html"><b><span class="icon-users bigger" ></span> &nbsp Qui sont les contributeurs ?</b></a> </li>
+            <li><a href="/comics.html"><b><span class="icon-superman bigger" ></span> &nbsp Quel contributeur êtes-vous ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/contributions.html"><b><span class="icon-graph-int bigger" ></span> &nbsp Le site évolue-t-il ?</b></a> </li>
+            <li class="divider"></li>
+            <li><a href="/magna-charta.html"><b><span class="glyphicon glyphicon-book font12" ></span> &nbsp La charte du site</b></a></li>
+            <li><a href="/faq.html"><b><span class="glyphicon glyphicon-question-sign font12" ></span> &nbsp FAQ</b></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div id="notifications">
+</div>
+<div id="error-container" class="container-fluid">
+</div>
+  <div class="row">
+    <div class="col-xs-12 col-md-offset-2 col-md-8 center">
+      <span id="static" class="alert alert-warning alert-dismissible show" role="alert"  style="margin-bottom: 10px; margin-top: 10px;">
+        <strong>Controver</strong>Sciences est archivé. Il reste consultable mais il n'est plus possible de contribuer. <br>
+        Le code source pour faire tourner le serveur reste disponible sur <a href="https://github.com/ThibaultLatrille/ControverSciences" target="_blank">GitHub</a>.
+        <button type="button" class="close" data-dismiss="alert" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </span>
+    </div>
+  </div>
+<div id="my-container" class="container-fluid">
+  <div class="col-xs-12 col-lg-8 col-lg-offset-2">
+    <div class="panel panel-default">
+      <div class="row">
+        <div class="col-xs-12 col-md-10 col-lg-offset-1">
+
+          <div id="magna-charta" class="panel-body">
+            <h2>Markdown, un petit tuto</h2>
+
+            <div id="not-timeline">
+              <h3 id="introduction"><strong>C'est quoi le markdown ?</strong></h3>
+
+              <p>
+                Markdown est un langage de balisage léger créé en 2004.
+                Son but est d'offrir une syntaxe facile à lire et à écrire.
+              </p>
+
+              <h3 id="bold-section"><strong>Gras et italique</strong></h3>
+              <textarea name="bold" id="bold" class="form-control textarea" rows="4">
+Les balises * et _ peuvent toutes les deux servir à faire  du gras ou de l&#39;italique.
+Un texte entouré par __deux balises__ est **en gras**.
+Alors qu&#39;un texte entouré par _une seule balise_ est *en italique*.</textarea>
+
+              <h3 id="sup-section"><strong>Indice et Exposant</strong></h3>
+              <textarea name="script" id="script" class="form-control textarea" rows="3">
+Le 1^(er) ingrédient, du glucose (C^(_6)H^(_12)O^(_6))</textarea>
+
+              <h3 id="liste-section"><strong>Liste à puce et ordonnée</strong></h3>
+              <textarea name="list" id="list" class="form-control textarea" rows="8">
+Liste à puce :
+- 6 œufs
+- 200g de farine
+
+Liste ordonnée :
+1. Mettre les œufs dans la farine
+2. Mélanger le tout</textarea>
+
+              <h3 id="href-section"><strong>Lien externes</strong></h3>
+              <textarea name="href" id="href" class="form-control textarea" rows="3">
+Les liens sont composés de deux parties : le nom du lien entre crochets `[]`, suivi de l&#39;adresse du lien entre parenthèses `()`.
+
+Par exemple notre GitHub est [ici](https://github.com/ThibaultLatrille/ControverSciences) et notre Slack à l&#39;adresse [https://controversciences.slack.com](https://controversciences.slack.com)</textarea>
+
+              <h3 id="link-section"><strong>Lien vers des références</strong></h3>
+              <textarea name="link_tim" id="link-tim" class="form-control textarea" rows="8">
+Les liens vers des références sont des cas spéciaux de liens Markdown, utilisant le balisage conventionnel crochets suivi de parenthèses `[nom](adresse)` dont l'adresse est remplacé par l'identifiant de la référence.
+
+*e.g.* D'après l'étude de [Anthony D. Barnosky, Nicholas Matzke, Sus...](258)
+
+En remplaçant le nom du lien par le symbole `*`, la référence est numérotée automatiquement et ce numéro est mit en exposant.
+
+*e.g.* Plusieurs références viennent appuyer cette hypothèse[*](260)[*](258)[*](649)[*](306) ou l'infirmer[*](254)[*](637)[*](322)
+</textarea>
+
+              <h3 id="link-tim-section"><strong>Lien vers des controverses</strong></h3>
+              <textarea name="link" id="link" class="form-control textarea" rows="5">
+Les liens vers des controverses sont aussi des cas spéciaux de liens Markdown, utilisant le balisage conventionnel crochets suivi de parenthèses `[nom](adresse)` dont l'adresse est remplacé par l'identifiant de la controverses précédé du texte `/controverses/`.
+
+*e.g.* Aller voir la controverse [Y a-t-il eu une pause dans le réchauffement climatique entre 1998 et 2012&nbsp?](/controverses/62)</textarea>
+              <h3 id="sandbox-section"><strong>Bac à sable</strong></h3>
+              <textarea name="sandbox" id="sandbox" class="form-control textarea" rows="3">
+Pour vous entrainer</textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="mytimlist" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+        <h4 class="modal-title" id="myModalLabel">
+              Utiliser un lien vers une controverse
+        </h4>
+      </div>
+          <div class="modal-body">
+            <button type="button" class="btn btn-success pull-right" data-dismiss="modal" data-toggled="no" id="save-btn-tim">
+              <span class="icon icon-reference"></span>
+              Utiliser ce lien
+            </button>
+
+                <div class="box">
+                  <div class="container-jets">
+                    <span class="icon glyphicon glyphicon-filter"></span>
+                    <input type="search" id="jetsTimSearch" placeholder="Filtrer"/>
+                  </div>
+                </div>
+                <script type="text/javascript">
+                    $(document).ready(function () {
+                        var timJets = new Jets({
+                            searchTag: '#jetsTimSearch',
+                            contentTag: '#jetsTimContent'
+                        });
+                    });
+                </script>
+            <div id="jetsTimContent" data-toggle="buttons">
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_188" value="188" title="Est-il légitime de définir l&amp;#39;anthropocène comme époque géologique&amp;nbsp?" />
+                    <b>Est-il légitime de définir l&#39;anthropocène comme époque géologique&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_252" value="252" title="Quel est l&amp;#39;impact de la production nucléaire sur la biodiversité&amp;nbsp?" />
+                    <b>Quel est l&#39;impact de la production nucléaire sur la biodiversité&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_193" value="193" title="La chasse peut-elle être bénéfique à la biodiversité&amp;nbsp?" />
+                    <b>La chasse peut-elle être bénéfique à la biodiversité&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_158" value="158" title="La conservation ex-situ est-elle pertinente?" />
+                    <b>La conservation ex-situ est-elle pertinente?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_288" value="288" title="Le changement de statut de conservation d&amp;#39;une espèce a-t-il vraiment un impact sur son devenir&amp;nbsp?" />
+                    <b>Le changement de statut de conservation d&#39;une espèce a-t-il vraiment un impact sur son devenir&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_72" value="72" title="Dans un futur proche, sera-t-il techniquement possible de cloner des mammouths&amp;nbsp?" />
+                    <b>Dans un futur proche, sera-t-il techniquement possible de cloner des mammouths&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_55" value="55" title="Le réchauffement climatique peut-il provoquer des séismes&amp;nbsp?" />
+                    <b>Le réchauffement climatique peut-il provoquer des séismes&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+                  <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                    <input type="radio" name="timeline_id" id="timeline_id_62" value="62" title="Y a-t-il eu une pause dans le réchauffement climatique entre 1998 et 2012&amp;nbsp?" />
+                    <b>Y a-t-il eu une pause dans le réchauffement climatique entre 1998 et 2012&nbsp?</b><br>
+                  <span class="pull-right checked">
+                            </span>
+                  </div>
+
+            </div>
+            <br>
+            <br>
+            <a class="btn btn-primary btn-block" target="_blank" href="#"><span class="glyphicon glyphicon-link" >
+        </span> Créer des liens entre cette controverse et d'autres</a>
+          </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+    $('#save-btn-tim').on('click', function (event) {
+        this.setAttribute("data-toggled", 'yes');
+    });
+    $(document).ready(function () {
+        var input = $("input[type='radio'][name='timeline_id']").first().prop('checked', true);
+        input.parent().addClass("active");
+    });
+    $('[data-toggle="tooltip"]').tooltip({container: 'body'});
+</script>
+
+<div class="modal fade" id="mylist" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+        <h4 class="modal-title" id="myModalLabel"> Utiliser un lien vers une référence </h4>
+      </div>
+      <div class="modal-body clearfix">
+        <button type="button" class="btn btn-success pull-right" data-dismiss="modal" data-toggled="no" id="save-btn">
+          <span class="icon icon-reference"></span>
+          Utiliser ce lien
+        </button>
+
+            <div class="box">
+              <div class="container-jets">
+                <span class="icon glyphicon glyphicon-filter"></span>
+                <input type="search" id="jetsRefSearch" placeholder="Filtrer"/>
+              </div>
+            </div>
+            <script type="text/javascript">
+                $(document).ready(function () {
+                    var refJets = new Jets({
+                        searchTag: '#jetsRefSearch',
+                        contentTag: '#jetsRefContent'
+                    });
+                });
+            </script>
+        <div id="jetsRefContent" data-toggle="buttons">
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_303" value="303" title="Mass extinction in poorly known taxa" />
+                <b>Mass extinction in poorly known taxa</b><br>
+                2015 - <i>Claire Régnier, Guillaume Achaz, Amaury Lambert, Robert H. Cowie, Philippe Bouchet, Benoît Fontaine</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_250" value="250" title="Estimating Extinction Risk from Climate Change" />
+                <b>Estimating Extinction Risk from Climate Change</b><br>
+                2015 - <i>Lee Hannah</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_253" value="253" title="Accelerating extinction risk from climate change" />
+                <b>Accelerating extinction risk from climate change</b><br>
+                2015 - <i>M. C. Urban</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_321" value="321" title="Recent Trends in Local-Scale Marine Biodiversity Reflect Community Structure and Human Impacts" />
+                <b>Recent Trends in Local-Scale Marine Biodiversity Reflect Community Structure and Human Impacts</b><br>
+                2015 - <i>Robin Elahi, Mary I. O’Connor, Jarrett E.K. Byrnes, Jillian Dunic, Britas Klemens Eriksson, Marc J.S. Hensel, Patrick J. Kearns</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_1235" value="1235" title="Accelerated modern human–induced species losses: Entering the sixth mass extinction" />
+                <b>Accelerated modern human–induced species losses: Entering the sixth mass extinction</b><br>
+                2015 - <i>Gerardo Ceballos, Paul R. Ehrlich, Anthony D. Barnosky, Andrés García, Robert M. Pringle, Todd M. Palmer</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_293" value="293" title="Accelerated modern human–induced species losses: Entering the sixth mass extinction" />
+                <b>Accelerated modern human–induced species losses: Entering the sixth mass extinction</b><br>
+                2015 - <i>Gerardo Ceballos, Paul R. Ehrlich, Anthony D. Barnosky, Andrés García, Robert M. Pringle and Todd M. Palmer</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_261" value="261" title="Faculty of 1000 evaluation for Accelerated modern human-induced species losses: Entering the sixth mass extinction." />
+                <b>Faculty of 1000 evaluation for Accelerated modern human-induced species losses: Entering the sixth mass extinction.</b><br>
+                2015 - <i>Ferdinando Boero</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_307" value="307" title="The sixth extinction: an unnatural history" />
+                <b>The sixth extinction: an unnatural history</b><br>
+                2014 - <i>Elizabeth Kolbert</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_306" value="306" title="Human acceleration of animal and plant extinctions: A Late Pleistocene, Holocene, and Anthropocene continuum" />
+                <b>Human acceleration of animal and plant extinctions: A Late Pleistocene, Holocene, and Anthropocene continuum</b><br>
+                2013 - <i>Todd J. Brajea, Jon M. Erlandsonb</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_252" value="252" title="Impacts on biodiversity of different Outlook climate change mitigation scenarios " />
+                <b>Impacts on biodiversity of different Outlook climate change mitigation scenarios </b><br>
+                2012 - <i>OEDC</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_264" value="264" title="Faculty of 1000 evaluation for Approaching a state shift in Earth&#39;s biosphere." />
+                <b>Faculty of 1000 evaluation for Approaching a state shift in Earth's biosphere.</b><br>
+                2012 - <i>Anthony D. Barnosky, Elizabeth A. Hadly, Jordi Bascompte, Eric L. Berlow, James H. Brown, Mikael Fortelius, Wayne M. Getz, John Harte, Alan Hastings, Pablo A. Marquet, Neo D. Martinez, Arne Mooers, Peter Roopnarine, Geerat Vermeij, John W. Williams, Rosemary Gillespie, Justin Kitzes, Charles Marshall, Nicholas Matzke  , David P. Mindell , Eloy Revilla  & Adam B. Smith</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_637" value="637" title="Impacts of climate change on the future of biodiversity" />
+                <b>Impacts of climate change on the future of biodiversity</b><br>
+                2012 - <i>Céline Bellard, Cleo Bertelsmeier, Paul Leadley, Wilfried Thuiller and Franck Courchamp</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_254" value="254" title="Impacts of climate change on the future of biodiversity" />
+                <b>Impacts of climate change on the future of biodiversity</b><br>
+                2012 - <i>Céline Bellard, Cleo Bertelsmeier, Paul Leadley, Wilfried Thuiller and Franck Courchamp</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_258" value="258" title="Has the Earth’s sixth mass extinction already arrived?" />
+                <b>Has the Earth’s sixth mass extinction already arrived?</b><br>
+                2011 - <i>Anthony D. Barnosky, Nicholas Matzke, Susumu Tomiya, Guinevere O. U. Wogan, Brian Swartz, Tiago B. Quental, Charles Marshall, Jenny L. McGuire, Emily L. Lindsey, Kaitlin C. Maguire, Ben Mersey, Elizabeth A. Ferrer</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_313" value="313" title="Biodiversity: Species loss revisited" />
+                <b>Biodiversity: Species loss revisited</b><br>
+                2011 - <i> Carsten Rahbek	& Robert K. Colwell</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_296" value="296" title="Species–area relationships always overestimate extinction rates from habitat loss" />
+                <b>Species–area relationships always overestimate extinction rates from habitat loss</b><br>
+                2011 - <i>Fangliang He	& Stephen P. Hubbell</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_260" value="260" title="The sixth mass coextinction: are most endangered species parasites and mutualists?" />
+                <b>The sixth mass coextinction: are most endangered species parasites and mutualists?</b><br>
+                2009 - <i>R. R. Dunn, N. C. Harris, R. K. Colwell, L. P. Koh, N. S. Sodhi</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_322" value="322" title="Odonata enter the biodiversity crisis debate: The first global assessment of an insect group" />
+                <b>Odonata enter the biodiversity crisis debate: The first global assessment of an insect group</b><br>
+                2009 - <i>Viola Clausnitzer, Vincent J. Kalkman, Mala Ram, Ben Collen, Jonathan E.M. Baillie, Matjaž Bedjanič, William R.T. Darwall, Klaas-Douwe B. Dijkstra, Rory Dow, John Hawking, Haruki Karube, Elena Malikova, Dennis Paulson, Kai Schütte, Frank Suhling, Reagan J. Villanueva, Natalia von Ellenrieder, Keith Wilson</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_308" value="308" title="Re-assessing current extinction rates" />
+                <b>Re-assessing current extinction rates</b><br>
+                2009 - <i>Nigel E. Stork</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_323" value="323" title="The coral reef crisis: The critical importance of&lt;350ppm CO2" />
+                <b>The coral reef crisis: The critical importance of<350ppm CO2</b><br>
+                2009 - <i>J.E.N. Veron, O. Hoegh-Guldberg, T.M. Lenton, J.M. Lough, D.O. Obura, P. Pearce-Kelly, C.R.C. Sheppard, M. Spalding, M.G. Stafford-Smith, A.D. Rogers</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_259" value="259" title="Are we in the midst of the sixth mass extinction? A view from the world of amphibians" />
+                <b>Are we in the midst of the sixth mass extinction? A view from the world of amphibians</b><br>
+                2008 - <i>D. B. Wake, V. T. Vredenburg</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_649" value="649" title="Forecasting the Effects of Global Warming on Biodiversity" />
+                <b>Forecasting the Effects of Global Warming on Biodiversity</b><br>
+                2007 - <i>DANIEL B. BOTKIN, HENRIK SAXE, MIGUEL B. ARAÚJO, RICHARD BETTS, RICHARD H. W. BRADSHAW, TOMAS CEDHAGEN, PETER CHESSON, TERRY P. DAWSON, JULIE R. ETTERSON, DANIEL P. FAITH, SIMON FERRIER, ANTOINE GUISAN, ANJA SKJOLDBORG HANSEN, DAVID W. HILBERT, CRAIG LOEHLE, CHRIS MARGULES, MARK NEW, MATTHEW J. SOBEL, AND DAVID R. B. STOCKWELL</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_309" value="309" title="A sixth mass extinction?" />
+                <b>A sixth mass extinction?</b><br>
+                2007 - <i>Chris D. Thomas</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_297" value="297" title="The Future of Tropical Forest Species" />
+                <b>The Future of Tropical Forest Species</b><br>
+                2006 - <i>S. Joseph Wright & Helene C. Muller-Landau</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_251" value="251" title="Extinction risk from climate change" />
+                <b>Extinction risk from climate change</b><br>
+                2004 - <i>Chris D. Thomas, Alison Cameron, Rhys E. Green, Michel Bakkenes, Linda J. Beaumont, Yvonne C. Collingham, Barend F. N. Erasmus, Marinez Ferreira de Siqueira, Alan Grainger, Lee Hannah, Lesley Hughes, Brian Huntley, Albert S. van Jaarsveld, Guy F. Midgley, Lera Miles, Miguel A. Ortega-Huerta, A. Townsend Peterson, Oliver L. Phillips & Stephen E. Williams</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+              <div class="btn btn-default btn-block text-left timeline-private_timeline-check">
+                <input type="radio" name="reference_id" id="reference_id_302" value="302" title="Cretaceous Meteor Showers, the Human Ecological “Niche,” and the Sixth Extinction" />
+                <b>Cretaceous Meteor Showers, the Human Ecological “Niche,” and the Sixth Extinction</b><br>
+                1999 - <i>Niles Eldredge</i>
+                  <span class="pull-right checked">
+                            </span>
+              </div>
+
+        </div>
+        <br>
+
+        <div class="modal-footer">
+          <div class="pull-left" style="padding-left: 10px;text-align: left">
+            <span class="glyphicon glyphicon-info-sign"></span> Astuces pour les liens vers des références : <br>
+
+            <div style="padding: 10px">
+              <b>Numérotation automatique des liens en utilisant le caractère * </b><br>
+              &nbsp <b>e.g.</b> [*](<span class="my-number"></span>)
+              <span style="padding: 0 5px">&#8594;</span>
+              <a class="my-link" target="_blank" href=''><sup>[1]</sup></a>
+              <br>
+              <br>
+              <b>Texte personnalisé dans le lien</b><br>
+              &nbsp <b>e.g.</b> [mon texte ici](<span class="my-number"></span>)
+              <span style="padding: 0 5px">&#8594;</span>
+              <a class="my-link" target="_blank" href=''>mon texte ici</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script type="text/javascript">
+    $('#save-btn').on('click', function (event) {
+        this.setAttribute("data-toggled", 'yes');
+    });
+    $("input[type='radio'][name='reference_id']").change(function (e) {
+        var valueSelected = this.value;
+        $('.my-number').text(valueSelected);
+        $('.my-link').attr('href', '/references/' + valueSelected);
+    });
+    $(document).ready(function () {
+        var input = $("input[type='radio'][name='reference_id']").first().prop('checked', true);
+        input.parent().addClass("active");
+        var valueSelected = input.val();
+        $('.my-number').text(valueSelected);
+        $('.my-link').attr('href', '/references/' + valueSelected);
+    });
+    $('[data-toggle="tooltip"]').tooltip({container: 'body'});
+</script>
+
+<div class="modal fade" id="myref" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+        <h4 class="modal-title" id="myModalLabel"> Ajouter un lien externe </h4>
+      </div>
+      <div class="modal-body">
+        <input id="http-text" type="text" class="form-control" placeholder="http://">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-dismiss="modal" data-toggled="no" id="save-btn-http">
+          Ajouter
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+    $('#save-btn-http').on('click', function (event) {
+        this.setAttribute("data-toggled", 'yes');
+    });
+</script>
+
+<div class="modal fade" id="mywiki" tabindex="-1">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+        <h4 class="modal-title" id="myModalLabel"> <span class="icon-wiki bigger"></span> Créer un lien vers un article Wikipédia </h4>
+      </div>
+      <div class="modal-body">
+        <b>Mot clé pour chercher l'article sur wikipédia</b>
+        <input id="wiki-text" type="text" class="form-control" value="Controverse">
+        <br>
+        <div class="center clearfix">
+          <button type="button" class="btn btn-success" data-dismiss="modal" data-toggled="no" id="save-btn-wiki">
+            <span class="icon icon-wiki"></span>
+            Créer un lien vers l'article wikipédia sélectionné
+          </button>
+        </div>
+        <br>
+        <div id="wiki-example" class="center">
+          <b>e.g.</b> [<span class="ex-wiki-text"></span>](<span class="ex-wiki-link"></span>)
+          <span style="padding: 0 5px">&#8594;</span>
+          <a class="ex-wiki-href" target="_blank" href=''><span class="ex-wiki-text"></span></a>
+        </div>
+        <br>
+        <div id="wiki-loader" class="center" style="display: none">
+          Chargement <br>
+          <div class="loader">
+            <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                 width="24px" height="30px" viewBox="0 0 24 30" style="enable-background:new 0 0 50 50;" xml:space="preserve">
+              <rect x="0" y="10" width="4" height="10" fill="#333" opacity="0.2">
+                <animate attributeName="opacity" attributeType="XML" values="0.2; 1; .2" begin="0s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="height" attributeType="XML" values="10; 20; 10" begin="0s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="y" attributeType="XML" values="10; 5; 10" begin="0s" dur="0.6s" repeatCount="indefinite" />
+              </rect>
+              <rect x="8" y="10" width="4" height="10" fill="#333"  opacity="0.2">
+                <animate attributeName="opacity" attributeType="XML" values="0.2; 1; .2" begin="0.15s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="height" attributeType="XML" values="10; 20; 10" begin="0.15s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="y" attributeType="XML" values="10; 5; 10" begin="0.15s" dur="0.6s" repeatCount="indefinite" />
+              </rect>
+              <rect x="16" y="10" width="4" height="10" fill="#333"  opacity="0.2">
+                <animate attributeName="opacity" attributeType="XML" values="0.2; 1; .2" begin="0.3s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="height" attributeType="XML" values="10; 20; 10" begin="0.3s" dur="0.6s" repeatCount="indefinite" />
+                <animate attributeName="y" attributeType="XML" values="10; 5; 10" begin="0.3s" dur="0.6s" repeatCount="indefinite" />
+              </rect>
+            </svg>
+          </div>
+        </div>
+        <div id="wiki-list" data-toggle="buttons">
+        </div>
+      </div>
+      <div class="modal-footer">
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="text/javascript">
+    $('#save-btn-wiki').on('click', function (event) {
+        this.setAttribute("data-toggled", 'yes');
+    });
+</script>
+
+<script type="text/javascript">
+    $("#bold").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkInt', 'cmdUrl', 'cmdWiki', 'cmdLinkCVS', 'cmdList', 'cmdListO', 'cmdSuperScript', 'cmdSubScript']
+    });
+    $("#script").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkInt', 'cmdUrl', 'cmdWiki', 'cmdLinkCVS', 'cmdList', 'cmdListO', 'cmdBold', 'cmdItalic']
+    });
+    $("#list").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkInt', 'cmdUrl', 'cmdWiki', 'cmdLinkCVS', 'cmdBold', 'cmdItalic', 'cmdSuperScript', 'cmdSubScript']
+    });
+    $("#href").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkInt', 'cmdLinkCVS', 'cmdWiki', 'cmdList', 'cmdListO', 'cmdBold', 'cmdItalic', 'cmdSuperScript', 'cmdSubScript']
+    });
+    $("#link").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkInt', 'cmdUrl', 'cmdWiki', 'cmdList', 'cmdListO', 'cmdBold', 'cmdItalic', 'cmdSuperScript', 'cmdSubScript']
+    });
+    $("#link-tim").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false,
+        hiddenButtons: ['cmdLinkCVS', 'cmdUrl', 'cmdWiki', 'cmdList', 'cmdListO', 'cmdBold', 'cmdItalic', 'cmdSuperScript', 'cmdSubScript']
+    });
+    $("#sandbox").markdown({
+        hideHelp: true,
+        autofocus: false,
+        savable: false
+    });
+    $('[data-toggle="tooltip"]').tooltip({container: 'body'});
+</script>
+</body>
+<footer class="clearfix">
+  <div id="about-link" class="white-href">
+    
+    <a href="/about.html"><span class="icon-frog normal"></span> A propos</a>
+  </div>
+</footer>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $('.fancybox').fancybox({
+            openEffect: 'elastic',
+            closeEffect: 'elastic'
+        });
+        autosize($('textarea'));
+    });
+    $('#newissue').on('shown.bs.modal', function () {
+        $('.my-btn', this).responsiveEqualHeightGrid();
+    });
+</script>
+
+
+</html>
